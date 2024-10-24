@@ -39,3 +39,25 @@ Mijn backend volgt een **3-lagen architectuur**, waarbij de applicatielogica is 
 4. **Repository**
    - De repository-laag is verantwoordelijk voor het ophalen en opslaan van data. Hier worden de verbindingen met de database beheerd en worden de gegevens opgeslagen of opgehaald om door de service laag verwerkt te worden.
 
+### API's
+De backend van de applicatie is opgedeeld in meerdere API's. Op dit moment zijn er drie actieve API's:
+
+1. **Authentication API**
+2. **Order API**
+3. **Flight API**
+
+Elke API is verdeeld op basis van specifieke entiteiten binnen de applicatie, wat betekent dat elke API verantwoordelijk is voor een afgebakend deel van de functionaliteit. Deze modulariteit draagt bij aan de onderhoudbaarheid van de applicatie, doordat elke API onafhankelijk kan worden ontwikkeld en beheerd.
+
+**Schaalbaarheid**
+
+Een belangrijk voordeel van het opsplitsen van de backend in meerdere API's is de verbeterde schaalbaarheid van de applicatie. Door deze aanpak kunnen beheerders de applicatie zowel **horizontaal** als **verticaal** schalen:
+
+- **Horizontale schaalbaarheid**: Dit betekent dat API's kunnen worden gedistribueerd over meerdere servers. Door elke API op zijn eigen server te laten draaien, kan de belasting beter worden verdeeld. Als een bepaalde API, zoals de Order API, meer verkeer of resources nodig heeft, kan deze apart worden geschaald zonder dat dit invloed heeft op de andere API's.
+  
+- **Verticale schaalbaarheid**: Naast horizontaal schalen (meer servers), kunnen API's ook op individuele servers beter worden geoptimaliseerd. Bijvoorbeeld door servers met meer geheugen of verwerkingskracht toe te wijzen aan specifieke API's die intensiever gebruik maken van resources.
+
+Een andere voordeel van het scheiden van API's is dat het kostenbesparend kan werken. In plaats van de volledige applicatie op een enkele krachtige server te draaien, kunnen de API's op verschillende, kleinere servers worden geplaatst. Dit maakt het mogelijk om alleen extra capaciteit toe te voegen aan de onderdelen van de applicatie die dit nodig hebben, wat kan resulteren in lagere hostingkosten.
+
+Kortom, door de API's te verdelen op basis van entiteiten, wordt niet alleen de schaalbaarheid van de applicatie verbeterd, maar kunnen ook de kosten voor hosting beter worden beheerd.
+
+
