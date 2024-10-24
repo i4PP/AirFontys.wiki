@@ -63,6 +63,9 @@ E2E-tests worden minder frequent uitgevoerd dan unit en integratietests, vanwege
 
 
 # Performance
+## Intro
+bij performance is de doel om testen of de reactie tijd van de backend en de forntend accaptable is voor scope van de functie en eisen te leggen om de applictaie meer gebruik vriendelijk te maken 
+
 # Veiligheid
 # Onderhoudbaarheid
 # Risicomanagement
