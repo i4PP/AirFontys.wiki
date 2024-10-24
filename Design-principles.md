@@ -65,6 +65,14 @@ Mijn backend volgt een **3-lagen architectuur**, waarbij de applicatielogica is 
 
 ![image](https://github.com/user-attachments/assets/65adeac6-927e-443d-82f1-db915b05d923)
 
+### ORM
+
+# Communication
+
+## Asynchronous communication
+
+## Communication protocols 
+
 
 
 
