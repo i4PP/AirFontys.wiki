@@ -1,9 +1,7 @@
-# Design Principles
-
-## Full Stack Applicatie
+# Full Stack Applicatie
 Een full stack applicatie omvat zowel de frontend (client-side) als de backend (server-side) componenten. Dit betekent dat de applicatie zowel de gebruikersinterface bevat waarmee gebruikers interacteren als de serverlogica en dataverwerking op de achtergrond. Een full stack ontwikkelaar werkt dus met zowel de technologieën voor de presentatie aan de voorkant als met de systemen en databases aan de achterkant.
 
-## Frontend
+# Frontend
 
 ### Vue.js
 Voor de frontend van mijn project maak ik gebruik van **Vue.js** in combinatie met **TypeScript**, samen met andere pakketten zoals **Vue Router** en **Tailwind CSS** voor het ontwerp.
@@ -17,14 +15,14 @@ Voor het routeren binnen de website maak ik gebruik van **Vue Router**, omdat di
 ### TypeScript
 Daarnaast heb ik **TypeScript** gekozen, omdat ik er in een eerder semester al kort mee had gewerkt. Dit project biedt de perfecte gelegenheid om mijn kennis ervan verder uit te breiden.
 
-## Backend
+# Backend
 
-### Java Spring Boot
+## Java Spring Boot
 Voor de backend maak ik gebruik van **Java Spring Boot**. Ik heb hiervoor gekozen omdat ik vorig jaar voornamelijk met C# heb gewerkt en nu mijn portfolio wil uitbreiden door nieuwe technologieën te verkennen. **Java** is een van de meest gebruikte programmeertalen, wat het een logische volgende stap maakt.
 
 Mijn backend bestaat uit verschillende **API's**, die elk in aparte projecten zijn ondergebracht. Hierdoor kunnen ze onafhankelijk van elkaar draaien, zonder onderlinge afhankelijkheden of problemen. Voor meer details over de architectuur gebruik ik het **C4-model**, dat een grafische uitleg biedt over hoe de architectuur is opgebouwd.
 
-### N-Layer Architectuur
+## N-Layer Architectuur
 Mijn backend volgt een **3-lagen architectuur**, waarbij de applicatielogica is verdeeld over verschillende specifieke lagen:
 
 1. **Presentation Layer**
@@ -39,7 +37,7 @@ Mijn backend volgt een **3-lagen architectuur**, waarbij de applicatielogica is 
 4. **Repository**
    - De repository-laag is verantwoordelijk voor het ophalen en opslaan van data. Hier worden de verbindingen met de database beheerd en worden de gegevens opgeslagen of opgehaald om door de service laag verwerkt te worden.
 
-### API's
+## API's
 De backend van de applicatie is opgedeeld in meerdere API's. Op dit moment zijn er drie actieve API's:
 
 1. **Authentication API**
@@ -48,8 +46,7 @@ De backend van de applicatie is opgedeeld in meerdere API's. Op dit moment zijn 
 
 Elke API is verdeeld op basis van specifieke entiteiten binnen de applicatie, wat betekent dat elke API verantwoordelijk is voor een afgebakend deel van de functionaliteit. Deze modulariteit draagt bij aan de onderhoudbaarheid van de applicatie, doordat elke API onafhankelijk kan worden ontwikkeld en beheerd.
 
-**Schaalbaarheid**
-
+### Schaalbaarheid
 Een belangrijk voordeel van het opsplitsen van de backend in meerdere API's is de verbeterde schaalbaarheid van de applicatie. Door deze aanpak kunnen beheerders de applicatie zowel **horizontaal** als **verticaal** schalen:
 
 - **Horizontale schaalbaarheid**: Dit betekent dat API's kunnen worden gedistribueerd over meerdere servers. Door elke API op zijn eigen server te laten draaien, kan de belasting beter worden verdeeld. Als een bepaalde API, zoals de Order API, meer verkeer of resources nodig heeft, kan deze apart worden geschaald zonder dat dit invloed heeft op de andere API's.
