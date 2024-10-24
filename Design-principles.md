@@ -48,6 +48,9 @@ Voor de backend maak ik gebruik van **Java Spring Boot**. Ik heb hiervoor gekoze
 
 Mijn backend bestaat uit verschillende **API's**, die elk in aparte projecten zijn ondergebracht. Hierdoor kunnen ze onafhankelijk van elkaar draaien, zonder onderlinge afhankelijkheden of problemen. Voor meer details over de architectuur gebruik ik het **C4-model**, dat een grafische uitleg biedt over hoe de architectuur is opgebouwd.
 
+### ORM
+ORM in Spring Boot staat voor Object-Relational Mapping. Het is een techniek die helpt bij het omzetten van data tussen object-georiënteerde programmeertalen zoals Java en relationele databases zoals MySQL of PostgreSQL. In Spring Boot wordt ORM vaak gebruikt in combinatie met JPA (Java Persistence API) en Hibernate als de implementatie van JPA.
+
 ## N-Layer Architectuur
 Mijn backend volgt een **3-lagen architectuur**, waarbij de applicatielogica is verdeeld over verschillende specifieke lagen:
 
@@ -64,8 +67,6 @@ Mijn backend volgt een **3-lagen architectuur**, waarbij de applicatielogica is 
    - De repository-laag is verantwoordelijk voor het ophalen en opslaan van data. Hier worden de verbindingen met de database beheerd en worden de gegevens opgeslagen of opgehaald om door de service laag verwerkt te worden.
 
 ![image](https://github.com/user-attachments/assets/65adeac6-927e-443d-82f1-db915b05d923)
-
-### ORM
 
 # Communication
 
