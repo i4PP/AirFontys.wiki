@@ -63,6 +63,9 @@ Mijn backend volgt een **3-lagen architectuur**, waarbij de applicatielogica is 
 4. **Repository**
    - De repository-laag is verantwoordelijk voor het ophalen en opslaan van data. Hier worden de verbindingen met de database beheerd en worden de gegevens opgeslagen of opgehaald om door de service laag verwerkt te worden.
 
+![image](https://github.com/user-attachments/assets/65adeac6-927e-443d-82f1-db915b05d923)
+
+
 
 
 
