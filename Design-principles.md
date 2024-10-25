@@ -68,6 +68,28 @@ Mijn backend volgt een **3-lagen architectuur**, waarbij de applicatielogica is 
 
 ![image](https://github.com/user-attachments/assets/65adeac6-927e-443d-82f1-db915b05d923)
 
+# Database 
+Voor de database maak ik gebruik van MySQL. Hieronder is het ontwerp van mijn database te zien. De database wordt gehost op mijn eigen laptop, dus het draait op localhost.
+
+![image](https://github.com/user-attachments/assets/5785858a-2887-483f-a6eb-e6025bf18040)
+
+# Externe API
+Om actuele vluchtgegevens op te halen, moet ik gebruikmaken van een externe API. Hiervoor heb ik contact opgenomen met een bedrijf genaamd AviationStack en gevraagd of ik toegang mocht krijgen tot hun services voor een schoolopdracht. Ik kreeg toestemming van hen, maar tijdens het gebruik van hun API kwam ik helaas enkele nadelen tegen.
+
+## Nadelen
+1. De API kan alleen vluchtinformatie opvragen voor een periode van minimaal 7 dagen in de toekomst.
+2. Het is niet mogelijk om direct op specifieke vluchten te zoeken. Om bijvoorbeeld een vlucht van Schiphol naar JFK te vinden, vraagt de API om alle vluchten op een bepaalde datum vanaf Schiphol op te halen. Vervolgens moet de applicatie zelf in deze lijst zoeken naar vluchten die naar JFK gaan.
+3. De reactietijd van de API is vrij traag, met een gemiddelde responstijd van ongeveer 700 ms.
+
+## Veiligheid 
+In het C4-diagram is de externe API van Aviationstack verborgen achter een eigen API. Deze opzet voorkomt directe communicatie tussen de front-end en de externe API. Requests naar de externe API gaan via de eigen API, waarbij een persoonlijke API-sleutel wordt gebruikt. Omdat de service van Aviationstack betaald is en bepaalde limieten kent, blijft deze API-sleutel afgeschermd om te voorkomen dat onbevoegden er toegang toe hebben.
+
+![image](https://github.com/user-attachments/assets/52fbe178-4da3-4045-929f-ae598fb5b476)
+ 
+voor meer info over [aviationstack](https://aviationstack.com/)
+
+
+
 # Communication
 
 ## Asynchronous communication
