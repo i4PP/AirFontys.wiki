@@ -1,7 +1,7 @@
 # CI/CD
 Een CI/CD-pipeline is een reeks geautomatiseerde stappen die softwareontwikkelaars helpt om nieuwe code snel, betrouwbaar en continu te integreren, testen en uit te rollen. Met Continuous Integration (CI) worden codewijzigingen automatisch geïntegreerd in de bestaande codebasis en getest om snel fouten op te sporen. Vervolgens zorgt Continuous Delivery (CD) ervoor dat de code klaarstaat voor productie. Deze aanpak maakt snellere releases mogelijk, minimaliseert fouten.
 
-## CI/CD functies
+## Functies 
 1. **Code Builden**:
    - De code compileren om te controleren of er geen fouten zijn in de basisstructuur.
    - Artefacten (zoals `.jar`- of `.zip`-bestanden) maken die later naar productie kunnen worden gedeployed.
@@ -28,7 +28,7 @@ Een CI/CD-pipeline is een reeks geautomatiseerde stappen die softwareontwikkelaa
 7. **Automatische Feedback naar Ontwikkelaars**:
    - Notificaties versturen (bijv. via Slack of e-mail) wanneer de build slaagt of faalt, zodat ontwikkelaars direct actie kunnen ondernemen.
 
-## CI/CD implentatie 
+## Implementatie 
 bij deze project word de pipeline in twee workflows gesplit eentje van de ci and eentje voor de cd. waarbij de ci kijkt naar de code zelf zoals testen en qualiteit en cd zorgt voor het deployeen van de code.
 
 ### CI
