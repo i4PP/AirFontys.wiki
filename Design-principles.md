@@ -102,6 +102,8 @@ Websockets bieden een persistente, tweerichtingsverbinding tussen client en serv
 Gebruik van @Scheduled en asynchrone verwerking
 In de back-end wordt Spring Boot's @Scheduled-annotatie gebruikt om op vaste tijdstippen gegevens op te halen. Deze taakuitvoering verloopt asynchroon: door de taken in aparte threads uit te voeren, blijft de applicatie responsief en wordt de hoofd thread niet geblokkeerd. Asynchrone verwerking zorgt ervoor dat AirFontys schaalbaar blijft en meerdere gebruikers tegelijk kan bedienen. Zodra nieuwe vluchtgegevens binnenkomen, worden deze via de openstaande websocket-verbinding direct naar de front-end gepusht.
 
+![image](https://github.com/user-attachments/assets/105e7991-13a3-4816-9b24-8443962a0ed6)
+
 
 
 
