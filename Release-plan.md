@@ -29,8 +29,7 @@ Voor dit project volg ik geen complexe branchingstrategie, omdat ik het overbodi
 
 
 # Docker
-Alle Docker-images worden geüpload naar Docker Hub. Met behulp van Watchtower in mijn Docker Compose-configuratie wordt elke 24 uur gecontroleerd of er een nieuwere release beschikbaar is. Als dat het geval is, wordt de nieuwe versie gepulld en uitgevoerd. Hieronder zie je hoe de docker-compose.yml file is opgebouwd.
-
+Alle Docker-images worden geüpload naar Docker Hub. Met behulp van Watchtower in mijn Docker Compose-configuratie wordt elke 24 uur gecontroleerd of er een nieuwere release beschikbaar is. Als dat het geval is, wordt de nieuwe versie gepulld en uitgevoerd. Verder staat mij MySql database ook in docker container. Hieronder zie je hoe de docker-compose.yml file is opgebouwd. v
 ![image](https://github.com/user-attachments/assets/7ae224c5-aa42-41ff-8dfb-cc40d59e7ee1)
 
 
