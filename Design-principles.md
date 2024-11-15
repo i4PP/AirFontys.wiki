@@ -92,9 +92,18 @@ voor meer info over [aviationstack](https://aviationstack.com/)
 
 # Communication
 
-## Asynchronous communication
-
 ## Communication protocols 
+Voor de live vluchtupdatepagina van AirFontys word er een andere Communication protocols gebruikt, waarbij in plaats van traditionele REST API-aanroepen gebruik wordt gemaakt van websockets.
+
+### Websockets
+Websockets bieden een persistente, tweerichtingsverbinding tussen client en server, waardoor beide partijen continu en in real-time gegevens kunnen uitwisselen zonder telkens een nieuwe verbinding op te zetten. Dit protocol werkt anders dan het gebruikelijke HTTP, waarbij voor elk verzoek een nieuwe verbinding wordt geopend. Met websockets blijft de verbinding na de initiële handshake open, wat zorgt voor lage latentie en vermindert de netwerkbelasting aanzienlijk. Zo kunnen vluchtwijzigingen direct naar de front-end worden gepusht zonder dat de gebruiker de pagina hoeft te vernieuwen. Deze aanpak maakt het systeem responsiever en verlaagt de wachttijd voor gebruikers.
+
+## Asynchronous communication
+Gebruik van @Scheduled en asynchrone verwerking
+In de back-end wordt Spring Boot's @Scheduled-annotatie gebruikt om op vaste tijdstippen gegevens op te halen. Deze taakuitvoering verloopt asynchroon: door de taken in aparte threads uit te voeren, blijft de applicatie responsief en wordt de hoofd thread niet geblokkeerd. Asynchrone verwerking zorgt ervoor dat AirFontys schaalbaar blijft en meerdere gebruikers tegelijk kan bedienen. Zodra nieuwe vluchtgegevens binnenkomen, worden deze via de openstaande websocket-verbinding direct naar de front-end gepusht.
+
+
+
 
 
 
