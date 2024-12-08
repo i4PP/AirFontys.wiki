@@ -40,5 +40,8 @@ Bijvoorbeeld: wanneer een gebruiker zich registreert, controleer ik alleen of de
 
 De andere optie, waarbij de eerste "end" het gebruikersscherm is en de tweede "end" de database, was minder logisch in dit project. Hiervoor zijn immers al andere tests ontwikkeld, en het doel van E2E-tests is juist om de gebruikerservaring te testen in plaats van technische details van de backend.
 
+![image](https://github.com/user-attachments/assets/8443216c-a271-4b81-9bb0-dcd87b7d470d)
+
+
 
 
