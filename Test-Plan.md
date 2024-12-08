@@ -1,5 +1,12 @@
 Hier komen alle tests die geschreven zijn voor dit programma, met een korte technische uitleg over de methode die is gevolgd bij het maken van de tests.
 
+# test omgeving 
+Er zijn twee testomgevingen opgezet voor het testen van dit project. De eerste omgeving is geïntegreerd in de pijplijn. Meer informatie hierover is te vinden in het gedeelde releaseplan.
+
+Voor de tweede testomgeving wordt het apparaat van de ontwikkelaar gebruikt om de testen uit te voeren, specifiek de end-to-end (E2E) testen. Deze testen vereisen de backend, frontend en database om volledig te kunnen functioneren.
+
+Om het testen te vereenvoudigen, is er een script geschreven dat de Docker Compose-configuratie opstart, de database leegt en vult met de benodigde gegevens voor de E2E-testen.
+
 # Unittest
 Voor unittest hebben we de keuze gemaakt om geen unittests te schrijven voor dit programma, maar ervan uit te gaan dat deze al uitgevoerd hadden moeten worden. De reden hiervoor is dat er in het vorige semester al voldoende unittests zijn geschreven. Het is echter belangrijk dat we ervan uitgaan dat deze tests zijn uitgevoerd, omdat anders de tests die gebruikmaken van unittest niet meer geldig zouden zijn.
 
@@ -25,6 +32,13 @@ Met deze methode is het mogelijk om fouten specifieker op te sporen. Dit type te
 Hieronder zie je alle onderdelen die worden getest bij een "standaard integratietest" van het inlogproces
 
 ![image](https://github.com/user-attachments/assets/25652ed6-323b-49d3-a641-094e68a59346)
+
+# End-to-End test 
+Over end-to-end (E2E) testen waren er verschillende meningen over hoe deze uitgevoerd moesten worden. In dit project is gekozen voor een aanpak waarbij zowel de eerste "end" als de tweede "end" het gebruikersscherm zijn. Hiermee wordt bedoeld dat alleen functionaliteiten worden getest die de gebruiker daadwerkelijk ziet en ervaart.
+
+Bijvoorbeeld: wanneer een gebruiker zich registreert, controleer ik alleen of de gebruiker direct wordt ingelogd (zoals de applicatie zou moeten doen) en of de gegevens correct in de local storage worden opgeslagen. Ik controleer echter niet of de gebruiker daadwerkelijk in de database wordt aangemaakt, omdat dit het domein is van integratie- en unittests (zie hierboven voor meer informatie).
+
+De andere optie, waarbij de eerste "end" het gebruikersscherm is en de tweede "end" de database, was minder logisch in dit project. Hiervoor zijn immers al andere tests ontwikkeld, en het doel van E2E-tests is juist om de gebruikerservaring te testen in plaats van technische details van de backend.
 
 
 
